@@ -1,0 +1,8 @@
+{
+  // Allow Tailwind CSS directives like @apply, @tailwind, and @layer
+  "css.lint.unknownAtRules": "ignore",
+  "scss.lint.unknownAtRules": "ignore",
+  "less.lint.unknownAtRules": "ignore"
+}
+
+

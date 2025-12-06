@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small helpers */
+.card { @apply bg-white p-4 rounded-lg shadow-sm; }
+.form-row { @apply mb-3; }
+.form-actions { @apply mt-4; }
